@@ -9,7 +9,7 @@ import java.lang.annotation.Target;
 /**
  * This annotations allows you to set the index of each row item.
  *
- * Created by ar on 8/03/2018.
+ * Created by ar on 8/03
  */
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.FIELD)

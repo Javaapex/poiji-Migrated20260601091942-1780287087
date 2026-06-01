@@ -14,6 +14,7 @@ public class Classes {
 	}
 
 	public void setClassA(PersonATest classA) {
+        Objects.requireNonNull(classA, "classA cannot be null");
 		this.classA = classA;
 	}
 
@@ -22,6 +23,7 @@ public class Classes {
 	}
 
 	public void setClassB(PersonBTest classB) {
+        Objects.requireNonNull(classB, "classB cannot be null");
 		this.classB = classB;
 	}
 

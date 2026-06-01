@@ -1,7 +1,7 @@
 package com.poiji.bind;
 
 /**
- * Created by hakan on 25.05.2020
+ * Created by hakan on 25
  */
 public interface PropertyUnmarshaller {
 

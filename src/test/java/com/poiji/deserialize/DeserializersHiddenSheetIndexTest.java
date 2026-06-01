@@ -5,7 +5,7 @@ import com.poiji.deserialize.model.byid.Person;
 import com.poiji.deserialize.model.byid.PersonSheetName;
 import com.poiji.exception.PoijiException;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 

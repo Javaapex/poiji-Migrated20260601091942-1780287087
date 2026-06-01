@@ -3,8 +3,7 @@ package com.poiji.deserialize;
 import com.poiji.exception.PoijiException;
 import com.poiji.option.PoijiOptions;
 import org.apache.poi.util.LocaleUtil;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.time.format.DateTimeFormatter;
 import java.util.Locale;
 
@@ -12,7 +11,7 @@ import static org.hamcrest.CoreMatchers.equalTo;
 import static org.hamcrest.MatcherAssert.assertThat;
 
 /**
- * Created by hakan on 19.07.2020
+ * Created by hakan on 19
  */
 @SuppressWarnings("unused")
 public class PoijiOptionsTest {

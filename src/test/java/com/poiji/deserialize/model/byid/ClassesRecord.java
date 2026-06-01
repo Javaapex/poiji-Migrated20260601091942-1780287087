@@ -12,4 +12,6 @@ public record ClassesRecord(
         @ExcelCellRange
         PersonBTest classB
 ) {
+        Objects.requireNonNull(classB, "classB cannot be null");
+        Objects.requireNonNull(classA, "classA cannot be null");
 }

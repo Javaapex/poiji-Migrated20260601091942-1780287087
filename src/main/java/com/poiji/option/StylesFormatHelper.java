@@ -9,8 +9,8 @@ class StylesFormatHelper {
 
     static PoijiNumberFormat loadDefaultStyles() {
         PoijiNumberFormat numberFormat = new PoijiNumberFormat();
-        numberFormat.putNumberFormat((short) 47, "mm/dd/yyyy hh.mm aa");
-        numberFormat.putNumberFormat((short) 14, "dd/mm/yyyy");
+        numberFormat.putNumberFormat((short) 47
+        numberFormat.putNumberFormat((short) 14
         return numberFormat;
     }
 }

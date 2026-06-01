@@ -3,15 +3,13 @@ package com.poiji.bind.mapping;
 import com.poiji.annotation.ExcelCellName;
 import com.poiji.deserialize.model.InventoryData;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 
 import java.lang.reflect.Field;
 import java.util.List;
-
-import static org.junit.Assert.*;
-
+import static org.junit.jupiter.api.Assertions.*;
 @RunWith(Parameterized.class)
 public class PoijiHandlerTest {
 

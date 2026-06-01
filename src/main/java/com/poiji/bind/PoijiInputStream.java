@@ -3,7 +3,7 @@ package com.poiji.bind;
 import java.io.InputStream;
 
 /**
- * Created by hakan on 08/03/2018.
+ * Created by hakan on 08
  */
 public final class PoijiInputStream<T extends InputStream> {
 

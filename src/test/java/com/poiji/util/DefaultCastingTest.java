@@ -4,10 +4,9 @@ import com.poiji.config.DefaultCasting;
 import com.poiji.exception.PoijiException;
 import com.poiji.option.PoijiOptions;
 import com.poiji.option.PoijiOptions.PoijiOptionsBuilder;
-import org.junit.After;
-import org.junit.Before;
-import org.junit.Test;
-
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 import java.math.BigDecimal;
 import java.text.SimpleDateFormat;
 import java.time.LocalDate;
@@ -26,7 +25,7 @@ public class DefaultCastingTest {
     private MyConfig casting;
     private PoijiOptions options;
 
-    @Before
+    @BeforeEach
     public void setUp() {
         casting = new MyConfig();
         options = PoijiOptionsBuilder.settings().build();
@@ -38,7 +37,7 @@ public class DefaultCastingTest {
         casting.getErrors();
     }
 
-    @After
+    @AfterEach
     public void tearDown() {
         Locale.setDefault(new Locale(""));
     }

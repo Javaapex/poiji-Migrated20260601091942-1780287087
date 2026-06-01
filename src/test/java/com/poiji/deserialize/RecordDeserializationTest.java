@@ -8,8 +8,7 @@ import com.poiji.deserialize.model.byname.EmployeeRecord;
 import com.poiji.deserialize.model.byname.OrgWithUnknownCellsRecord;
 import com.poiji.deserialize.model.byname.PersonRecord;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
@@ -39,9 +38,9 @@ public class RecordDeserializationTest {
         assertThat(firstEmployee.employeeId(), is(123923L));
         assertThat(firstEmployee.name(), is("Joe"));
         assertThat(firstEmployee.surname(), is("Doe"));
-        assertThat(firstEmployee.age(), is(30));
+        assertThat(firstEmployee.age(), is(30
         assertThat(firstEmployee.single(), is(true));
-        assertThat(firstEmployee.birthday(), is("4/9/1987"));
+        assertThat(firstEmployee.birthday(), is("4/9/1987
     }
 
     @Test
@@ -111,7 +110,7 @@ public class RecordDeserializationTest {
 
         // Verify that records with @ExcelCell work correctly
         for (CalculationRecord calculation : calculations) {
-            assertThat(calculation.fromDate().toString(), is("2018-01-01"));
+            assertThat(calculation.fromDate().toString(), is("2018
             assertThat(calculation.toDate().toString(), is("2018-06-30"));
         }
     }
@@ -134,6 +133,7 @@ public class RecordDeserializationTest {
             assertThat(firstEmployee.employeeId(), is(123923L));
             assertThat(firstEmployee.name(), is("Joe"));
         } catch (Exception e) {
+
             fail(e.getMessage());
         }
     }
@@ -157,6 +157,7 @@ public class RecordDeserializationTest {
             assertThat(employees, notNullValue());
             assertThat(employees.size(), is(3));
         } catch (Exception e) {
+
             fail(e.getMessage());
         }
     }
@@ -178,6 +179,7 @@ public class RecordDeserializationTest {
             EmployeeRecord firstEmployee = employees.get(0);
             assertThat(firstEmployee.employeeId(), is(123923L));
         } catch (Exception e) {
+
             fail(e.getMessage());
         }
     }
@@ -235,6 +237,7 @@ public class RecordDeserializationTest {
 
             workbook.close();
         } catch (Exception e) {
+
             fail(e.getMessage());
         }
     }
@@ -262,6 +265,7 @@ public class RecordDeserializationTest {
 
             workbook.close();
         } catch (Exception e) {
+
             fail(e.getMessage());
         }
     }
@@ -292,6 +296,7 @@ public class RecordDeserializationTest {
 
             workbook.close();
         } catch (Exception e) {
+
             fail(e.getMessage());
         }
     }

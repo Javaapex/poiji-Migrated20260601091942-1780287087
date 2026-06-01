@@ -6,8 +6,7 @@ import com.poiji.deserialize.model.byid.Person;
 import com.poiji.exception.PoijiException;
 import com.poiji.option.PoijiOptions;
 import com.poiji.option.PoijiOptions.PoijiOptionsBuilder;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.io.File;
 import java.util.List;
 

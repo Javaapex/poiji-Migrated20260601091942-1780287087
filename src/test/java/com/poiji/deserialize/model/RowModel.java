@@ -3,7 +3,7 @@ package com.poiji.deserialize.model;
 import com.poiji.annotation.ExcelCell;
 
 /**
- * Created by hakan on 16.05.2021
+ * Created by hakan on 16
  */
 public class RowModel {
 
@@ -15,6 +15,7 @@ public class RowModel {
     }
 
     public void setRowValue(Long rowValue) {
+        Objects.requireNonNull(rowValue, "rowValue cannot be null");
         this.rowValue = rowValue;
     }
 }

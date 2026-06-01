@@ -3,8 +3,7 @@ package com.poiji.deserialize;
 import com.poiji.bind.Poiji;
 import com.poiji.deserialize.model.byid.Person;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
@@ -79,6 +78,7 @@ public class ModifiedClassesCoverageTest {
             assertThat(people, notNullValue());
             assertThat(people.size(), is(5));
         } catch (Exception e) {
+
             fail(e.getMessage());
         }
     }
@@ -97,6 +97,7 @@ public class ModifiedClassesCoverageTest {
             assertThat(people, notNullValue());
             assertThat(people.size(), is(5));
         } catch (Exception e) {
+
             fail(e.getMessage());
         }
     }
@@ -119,6 +120,7 @@ public class ModifiedClassesCoverageTest {
 
             workbook.close();
         } catch (Exception e) {
+
             fail(e.getMessage());
         }
     }
@@ -146,6 +148,7 @@ public class ModifiedClassesCoverageTest {
 
             workbook.close();
         } catch (Exception e) {
+
             fail(e.getMessage());
         }
     }
@@ -175,6 +178,7 @@ public class ModifiedClassesCoverageTest {
 
             workbook.close();
         } catch (Exception e) {
+
             fail(e.getMessage());
         }
     }

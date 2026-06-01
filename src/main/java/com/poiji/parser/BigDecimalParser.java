@@ -20,6 +20,7 @@ public class BigDecimalParser implements Parser<BigDecimal> {
 
     @Override
     public BigDecimal parse(String value) {
+        Objects.requireNonNull(value, "value cannot be null");
         return (BigDecimal) delegate.parse(value);
     }
 }

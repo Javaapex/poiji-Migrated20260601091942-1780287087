@@ -4,8 +4,7 @@ import com.poiji.bind.Poiji;
 import com.poiji.config.Formatting;
 import com.poiji.deserialize.model.byid.FormattingPerson;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.io.File;
 import java.util.List;
 
@@ -15,7 +14,7 @@ import static org.hamcrest.CoreMatchers.notNullValue;
 import static org.hamcrest.MatcherAssert.assertThat;
 
 /**
- * Created by hakan on 2020-10-24
+ * Created by hakan on 2020
  */
 public class CustomFormattingTest {
 
@@ -69,6 +68,8 @@ public class CustomFormattingTest {
     static class MyFormattingXLSX implements Formatting {
         @Override
         public String transform(PoijiOptions options, String value) {
+        Objects.requireNonNull(value, "value cannot be null");
+        Objects.requireNonNull(options, "options cannot be null");
             return value.toLowerCase().trim();
         }
     }

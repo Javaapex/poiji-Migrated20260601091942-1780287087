@@ -5,7 +5,7 @@ import com.poiji.bind.mapping.PoijiLogCellFormat;
 import com.poiji.deserialize.model.byname.DateExcelColumn;
 import com.poiji.exception.PoijiExcelType;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 

@@ -3,8 +3,7 @@ package com.poiji.deserialize;
 import com.poiji.bind.Poiji;
 import com.poiji.deserialize.model.AutoImport;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.io.File;
 import java.util.List;
 
@@ -22,7 +21,7 @@ public class NullReferenceTest {
         List<AutoImport> result = Poiji.fromExcel(new File("src/test/resources/autos2.xlsx"), AutoImport.class, options);
 
         assertNotNull(result);
-        assertThat(result.size(), is(20));
+        assertThat(result.size(), is(20
         assertNull(result.get(0).getPmercado());
 
     }

@@ -6,7 +6,7 @@ import com.poiji.deserialize.model.byid.PersonATest;
 import com.poiji.deserialize.model.byid.PersonBTest;
 import com.poiji.option.PoijiOptions;
 import com.poiji.option.PoijiOptions.PoijiOptionsBuilder;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 

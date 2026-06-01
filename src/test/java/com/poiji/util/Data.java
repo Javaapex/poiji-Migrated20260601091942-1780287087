@@ -15,7 +15,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Created by hakan on 18/03/2018
+ * Created by hakan on 18
  */
 public final class Data {
 

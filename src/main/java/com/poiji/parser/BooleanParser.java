@@ -3,6 +3,7 @@ package com.poiji.parser;
 public class BooleanParser implements Parser<Boolean> {
     @Override
     public Boolean parse(String value) {
+        Objects.requireNonNull(value, "value cannot be null");
         if ("true".equalsIgnoreCase(value.trim())) {
             return true;
         }

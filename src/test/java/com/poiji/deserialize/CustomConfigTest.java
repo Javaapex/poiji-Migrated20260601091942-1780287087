@@ -5,8 +5,7 @@ import com.poiji.config.Casting;
 import com.poiji.deserialize.model.byid.ConfigPerson;
 import com.poiji.deserialize.model.byid.ListAttributes;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.io.File;
 import java.lang.reflect.Field;
 import java.math.BigDecimal;
@@ -18,7 +17,7 @@ import static org.hamcrest.CoreMatchers.notNullValue;
 import static org.hamcrest.MatcherAssert.assertThat;
 
 /**
- * Created by hakan on 2018-12-01
+ * Created by hakan on 2018
  */
 public class CustomConfigTest {
 
@@ -109,6 +108,9 @@ public class CustomConfigTest {
     static class MyConfigXLSX implements Casting {
         @Override
         public Object castValue(Field fieldType, String value, int row, int column, PoijiOptions options) {
+        Objects.requireNonNull(options, "options cannot be null");
+        Objects.requireNonNull(value, "value cannot be null");
+        Objects.requireNonNull(fieldType, "fieldType cannot be null");
             return value.trim();
         }
     }

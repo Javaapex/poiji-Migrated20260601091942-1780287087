@@ -4,7 +4,7 @@ import com.poiji.bind.Poiji;
 import com.poiji.deserialize.model.Student;
 import com.poiji.exception.PoijiException;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 

@@ -5,7 +5,7 @@ import com.poiji.deserialize.model.byid.Car;
 import com.poiji.deserialize.model.byid.Vehicle;
 import com.poiji.exception.InvalidExcelFileExtension;
 import com.poiji.exception.PoijiExcelType;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 

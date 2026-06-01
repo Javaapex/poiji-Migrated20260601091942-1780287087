@@ -3,8 +3,7 @@ package com.poiji.deserialize;
 import com.poiji.bind.Poiji;
 import com.poiji.deserialize.model.TestInfoXLSX;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.io.File;
 import java.util.List;
 
@@ -31,9 +30,9 @@ public class DisableXLSXNumberCellFormatFromOptionsTest {
         TestInfoXLSX test3 = result.get(2);
         TestInfoXLSX test4 = result.get(3);
 
-        assertThat(test1.getAmount().intValue(), is(123));
-        assertThat(test2.getAmount().intValue(), is(25));
-        assertThat(test3.getAmount().intValue(), is(-50));
+        assertThat(test1.getAmount().intValue(), is(123
+        assertThat(test2.getAmount().intValue(), is(25
+        assertThat(test3.getAmount().intValue(), is(-50
         assertThat(test4.getAmount().intValue(), is(-65));
     }
 }

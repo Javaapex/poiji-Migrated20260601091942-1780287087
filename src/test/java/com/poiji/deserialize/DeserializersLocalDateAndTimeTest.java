@@ -5,7 +5,7 @@ import com.poiji.config.DefaultCasting;
 import com.poiji.config.DefaultCastingError;
 import com.poiji.deserialize.model.Event;
 import com.poiji.option.PoijiOptions.PoijiOptionsBuilder;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 
@@ -17,8 +17,7 @@ import java.util.Arrays;
 import static com.poiji.util.Data.unmarshallingEvents;
 import static org.hamcrest.CoreMatchers.instanceOf;
 import static org.hamcrest.MatcherAssert.assertThat;
-import static org.junit.Assert.*;
-
+import static org.junit.jupiter.api.Assertions.*;
 @RunWith(Parameterized.class)
 public class DeserializersLocalDateAndTimeTest {
 

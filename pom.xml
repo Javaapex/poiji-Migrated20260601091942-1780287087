@@ -54,9 +54,9 @@
 
         <maven-release-plugin.version>3.0.1</maven-release-plugin.version>
         <maven-enforcer-plugin.version>3.4.1</maven-enforcer-plugin.version>
-        <maven.compiler.source>11</maven.compiler.source>
-        <maven.compiler.target>11</maven.compiler.target>
-        <java.version>11</java.version>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <java.version>17</java.version>
     </properties>
 
     <dependencies>
@@ -71,7 +71,13 @@
             <version>${junit.version}</version>
             <scope>test</scope>
         </dependency>
-    </dependencies>
+        <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <version>5.10.2</version>
+      <scope>test</scope>
+    </dependency>
+</dependencies>
 
     <build>
         <finalName>${project.artifactId}</finalName>
@@ -87,7 +93,7 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
                 <configuration>
-                    <release>11</release>
+                    <release>17</release>
                 </configuration>
             </plugin>
 
@@ -174,7 +180,12 @@
                     </gpgArguments>
                 </configuration>
             </plugin>
-        </plugins>
+              <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.2.5</version>
+      </plugin>
+</plugins>
     </build>
 
     <profiles>
@@ -233,7 +244,7 @@
                                     <goal>testCompile</goal>
                                 </goals>
                                 <configuration>
-                                    <release>11</release>
+                                    <release>17</release>
                                     <testExcludes>
                                         <exclude
                                         >**/model/byid/CalculationRecord.java</exclude>
@@ -281,7 +292,7 @@
                                     <goal>compile</goal>
                                 </goals>
                                 <configuration>
-                                    <release>21</release>
+                                    <release>17</release>
                                     <compileSourceRoots>
                                         <compileSourceRoot>${project.basedir}/src/main/java21</compileSourceRoot>
                                     </compileSourceRoots>
@@ -295,7 +306,7 @@
                                     <goal>testCompile</goal>
                                 </goals>
                                 <configuration>
-                                    <release>21</release>
+                                    <release>17</release>
                                 </configuration>
                             </execution>
                         </executions>

@@ -7,7 +7,7 @@ import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
 /**
- * @author Kome Avae 11/20/2018
+ * @author Kome Avae 11
  * */
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.FIELD)

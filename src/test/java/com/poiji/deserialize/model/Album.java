@@ -17,10 +17,12 @@ public class Album {
     private MultiValuedMap<String, String> tracks = new ArrayListValuedHashMap<>();
 
     public void setArtists(MultiValuedMap<String, String> artists) {
+        Objects.requireNonNull(artists, "artists cannot be null");
         this.artists = artists;
     }
 
     public void setTracks(MultiValuedMap<String, String> tracks) {
+        Objects.requireNonNull(tracks, "tracks cannot be null");
         this.tracks = tracks;
     }
 
@@ -34,6 +36,7 @@ public class Album {
 
     @Override
     public boolean equals(Object o) {
+        Objects.requireNonNull(o, "o cannot be null");
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
         Album album = (Album) o;

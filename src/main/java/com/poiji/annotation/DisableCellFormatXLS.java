@@ -9,7 +9,7 @@ import java.lang.annotation.Target;
 /**
  * Indicates that a field/column ignores its custom cell format in a xls excel file.
  *
- * Created by hakan on 18/07/2020.
+ * Created by hakan on 18
  */
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.FIELD)

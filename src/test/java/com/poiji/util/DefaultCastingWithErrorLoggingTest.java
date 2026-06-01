@@ -5,8 +5,8 @@ import com.poiji.config.DefaultCastingError;
 import com.poiji.option.PoijiOptions;
 import com.poiji.option.PoijiOptions.PoijiOptionsBuilder;
 import com.poiji.parser.BooleanParser;
-import org.junit.Before;
-import org.junit.Test;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 
@@ -41,7 +41,7 @@ public class DefaultCastingWithErrorLoggingTest {
         });
     }
 
-    @Before
+    @BeforeEach
     public void setUp() {
         casting = new MyConfig(true);
     }
@@ -585,7 +585,7 @@ public class DefaultCastingWithErrorLoggingTest {
     }
 
     // Date
-    // TODO: Impossible to test default casting of date without abstracting Calendar.getInstance()
+
     //  into something that can be mocked
     @Test
     public void castDateNullExceptionWithoutLogging() {

@@ -3,7 +3,7 @@ package com.poiji.bind.mapping;
 import com.poiji.annotation.ExcelCellName;
 import com.poiji.deserialize.model.InventoryData;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 

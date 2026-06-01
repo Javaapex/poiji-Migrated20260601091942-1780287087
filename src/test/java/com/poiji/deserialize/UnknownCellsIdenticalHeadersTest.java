@@ -4,7 +4,7 @@ import com.poiji.bind.Poiji;
 import com.poiji.deserialize.model.byid.OrgWithUnknownCells;
 import com.poiji.deserialize.model.byname.OrgWithUnknownCellsByName;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 

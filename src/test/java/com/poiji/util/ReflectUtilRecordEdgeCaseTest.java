@@ -3,8 +3,7 @@ package com.poiji.util;
 import com.poiji.exception.PoijiInstantiationException;
 import org.apache.commons.collections4.MultiValuedMap;
 import org.apache.commons.collections4.multimap.ArrayListValuedHashMap;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -35,13 +34,18 @@ public class ReflectUtilRecordEdgeCaseTest {
             String name,
             Integer age,
             Double salary
-    ) {}
+    ) {
+        Objects.requireNonNull(salary, "salary cannot be null");
+        Objects.requireNonNull(age, "age cannot be null");
+        Objects.requireNonNull(name, "name cannot be null");}
 
     // Test record with MultiValuedMap
     public record MultiValueMapRecord(
             String id,
             MultiValuedMap<String, String> values
-    ) {}
+    ) {
+        Objects.requireNonNull(values, "values cannot be null");
+        Objects.requireNonNull(id, "id cannot be null");}
 
     @Test
     public void shouldHandleAllPrimitiveTypesWithDefaults() {
@@ -116,7 +120,7 @@ public class ReflectUtilRecordEdgeCaseTest {
     public void shouldHandlePartiallyPopulatedPrimitiveRecord() {
         // Test record with some primitive values provided and others using defaults
         Map<String, Object> values = new HashMap<>();
-        values.put("intValue", 42);
+        values.put("intValue", 42
         values.put("longValue", 100L);
         values.put("boolValue", true);
         // Other primitives should use defaults

@@ -12,11 +12,12 @@ public class NumberParser implements Parser<Number> {
     }
 
     public Number parse(String value) {
+        Objects.requireNonNull(value, "value cannot be null");
         return parseNumber(value, numberFormat);
     }
 
     private static Number parseNumber(String value, NumberFormat instance) {
-        if (value == null || value.trim().isEmpty()) {
+        if (value == null || value.isBlank()) {
             throw new NumberFormatException(value);
         }
         ParsePosition pos = new ParsePosition(0);

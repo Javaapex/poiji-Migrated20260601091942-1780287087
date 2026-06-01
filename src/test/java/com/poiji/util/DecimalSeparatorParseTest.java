@@ -1,13 +1,17 @@
 package com.poiji.util;
 
 
+
+import static org.mockito.Mockito.*;
+import static org.mockito.ArgumentMatchers.*;
+import org.mockito.Mock;
+import org.mockito.InjectMocks;
 import com.poiji.annotation.ExcelCellName;
 import com.poiji.bind.Poiji;
 import com.poiji.exception.PoijiExcelType;
 import com.poiji.option.PoijiOptions;
-import org.junit.After;
-import org.junit.Test;
-
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Test;
 import java.io.InputStream;
 import java.util.List;
 import java.util.Locale;
@@ -29,7 +33,7 @@ public class DecimalSeparatorParseTest {
 
     }
 
-    @After
+    @AfterEach
     public void tearDown() {
         Locale.setDefault(new Locale(""));
     }

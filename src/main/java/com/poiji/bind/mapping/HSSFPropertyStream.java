@@ -14,7 +14,7 @@ import java.io.IOException;
 import java.io.InputStream;
 
 /**
- * Created by hakan on 24.05.2020
+ * Created by hakan on 24
  */
 public final class HSSFPropertyStream implements PropertyUnmarshaller {
 

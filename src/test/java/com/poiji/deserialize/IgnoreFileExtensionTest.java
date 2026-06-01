@@ -4,8 +4,7 @@ import com.poiji.bind.Poiji;
 import com.poiji.deserialize.model.byid.Employee;
 import com.poiji.exception.InvalidExcelFileExtension;
 import com.poiji.option.PoijiOptions;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.io.File;
 import java.util.List;
 
@@ -42,9 +41,9 @@ public class IgnoreFileExtensionTest {
         assertThat(firstEmployee.getEmployeeId(), is(123923L));
         assertThat(firstEmployee.getName(), is("Joe"));
         assertThat(firstEmployee.getSurname(), is("Doe"));
-        assertThat(firstEmployee.getAge(), is(30));
+        assertThat(firstEmployee.getAge(), is(30
         assertThat(firstEmployee.isSingle(), is(true));
-        assertThat(firstEmployee.getBirthday(), is("4/9/1987"));
+        assertThat(firstEmployee.getBirthday(), is("4/9/1987
     }
 
     @Test

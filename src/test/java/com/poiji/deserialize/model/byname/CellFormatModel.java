@@ -3,7 +3,7 @@ package com.poiji.deserialize.model.byname;
 import com.poiji.annotation.ExcelCellName;
 
 /**
- * Created by hakan on 11.10.2020
+ * Created by hakan on 11
  */
 public class CellFormatModel {
 

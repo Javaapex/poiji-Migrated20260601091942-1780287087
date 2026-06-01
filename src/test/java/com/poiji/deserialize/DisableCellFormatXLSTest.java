@@ -2,8 +2,7 @@ package com.poiji.deserialize;
 
 import com.poiji.bind.Poiji;
 import com.poiji.deserialize.model.TestInfo;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.io.File;
 import java.util.List;
 
@@ -25,9 +24,9 @@ public class DisableCellFormatXLSTest {
         TestInfo test3 = result.get(2);
         TestInfo test4 = result.get(3);
 
-        assertThat(test1.getAmount().intValue(), is(123));
-        assertThat(test2.getAmount().intValue(), is(25));
-        assertThat(test3.getAmount().intValue(), is(-50));
+        assertThat(test1.getAmount().intValue(), is(123
+        assertThat(test2.getAmount().intValue(), is(25
+        assertThat(test3.getAmount().intValue(), is(-50
         assertThat(test4.getAmount().intValue(), is(-65));
     }
 }

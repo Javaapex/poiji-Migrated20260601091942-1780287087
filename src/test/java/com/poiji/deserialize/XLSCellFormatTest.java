@@ -2,8 +2,7 @@ package com.poiji.deserialize;
 
 import com.poiji.bind.Poiji;
 import com.poiji.deserialize.model.byname.CellFormatModel;
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import java.io.File;
 import java.util.List;
 
@@ -19,7 +18,7 @@ public class XLSCellFormatTest {
 
         assertThat(result, notNullValue());
         CellFormatModel cellFormatModel = result.get(1);
-        assertThat(cellFormatModel.getAge(), is(40));
+        assertThat(cellFormatModel.getAge(), is(40
     }
 
 }
